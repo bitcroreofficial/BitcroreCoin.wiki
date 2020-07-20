@@ -138,7 +138,7 @@ then start Bitcrore Coin Daemon,
 
 After Daemon Successfully Started fire this command <code>getnewstakingaddress</code>
 
-[[https://raw.githubusercontent.com/bitcroreofficial/BC-MNScript/master/assests/15.png]]
+[[https://raw.githubusercontent.com/bitcroreofficial/BC-MNScript/master/assets/15.png]]
 
 last command return address that is your '''Staking Address'''.
 
@@ -146,7 +146,7 @@ Now on your local Machine, make a transaction for cold staking with help of <cod
 
 replcae <nowiki><Staking Address></nowiki> with your VPS Staking Address and <nowiki><Amount></nowiki> with you want to Stake.
 
-[[https://raw.githubusercontent.com/bitcroreofficial/BC-MNScript/master/assests/16.png]]
+[[https://raw.githubusercontent.com/bitcroreofficial/BC-MNScript/master/assets/16.png]]
 
 In output of Last Command you get owner_address is your '''Delegator'''
 
@@ -154,7 +154,7 @@ then, Back to your VPS,
 
 and fire <code>delegatoradd <Delegator></code> command, replace <nowiki><Delegator></nowiki> with Your Delegator.
 
-[[https://raw.githubusercontent.com/bitcroreofficial/BC-MNScript/master/assests/17.png]]
+[[https://raw.githubusercontent.com/bitcroreofficial/BC-MNScript/master/assets/17.png]]
 
 Now, you can check your cold staking balance with <code>getcoldstakingbalance</code>.
 
